@@ -1,0 +1,17 @@
+{
+    "timestamp": "2026-07-02_16-59-26",
+    "calibration": "calibrations\\2026-07-02_16-15-13\\calibration.json",
+    "wavelength_nm": 1553.5,
+    "V_qp": 0.472538,
+    "fp_nm_per_V": 8182.85,
+    "n_averages": 8,
+    "actual_fs_hz": 1907.35,
+    "total_duration_s": 68.72,
+    "freq_resolution_hz": 1.86265,
+    "rms_total_nm": 59.7675,
+    "rms_band_nm": 0.8095,
+    "freq_band_hz": [
+        0.01,
+        10.0
+    ]
+}

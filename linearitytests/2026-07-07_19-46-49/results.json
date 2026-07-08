@@ -1,0 +1,22 @@
+{
+    "timestamp": "2026-07-07_19-46-49",
+    "calibration": "calibrations\\2026-07-07_18-21-14\\calibration.json",
+    "wavelength_nm": 1553.5,
+    "amplitude_nm": 10.0,
+    "V_qp_estimate": 0.532715,
+    "V_qp_actual": 0.541429,
+    "ndi_pretest": -0.0161,
+    "V_bot": 0.540238,
+    "V_top": 0.54262,
+    "ramp_amplitude_V": 0.001191,
+    "ramp_offset_V": 0.541429,
+    "locked": true,
+    "rms_residual_model": 0.254243,
+    "r2_model": -9.19426,
+    "rms_residual_linear": 0.058851,
+    "r2_linear": 0.453789,
+    "linear_fit_slope_per_V": 78.031145,
+    "linear_fit_intercept": -42.188178,
+    "ndi_peak_to_peak": 0.393431,
+    "peak_nonlinearity_pct": 45.4687
+}

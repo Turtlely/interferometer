@@ -1,0 +1,44 @@
+Output directory: calibrations\2026-06-29_23-46-49
+Logging all output to: calibrations\2026-06-29_23-46-49\calibration_output.txt
+Requested freq : 0.500000 Hz
+Actual freq    : 0.465661 Hz
+Samples        : 16384
+Duration       : 2.147 s
+Phase alignment:
+  [up] shift=-15 samples  NTI var=0.000700
+  [down] shift=15 samples  NTI var=0.000830
+
+Trimmed to region of interest [0.350, 0.650] V (centered on V_CENTER=0.5):
+  Up:   2458 / 8193 samples kept
+  Down: 2458 / 8191 samples kept
+
+Fitting piezo model (up stroke)...
+    Measured 6 QP slopes: V=[0.369 0.418 0.467 0.514 0.561 0.607]  f'=[7600.4 7927.3 7949.3 8243.4 8237.5 8349.7] nm/V
+  A=1.0000  phi=1.4053 rad
+  6 quadrature points at V=[0.369 0.418 0.467 0.514 0.561 0.607]
+
+Fitting piezo model (down stroke)...
+    Measured 6 QP slopes: V=[0.366 0.412 0.458 0.506 0.554 0.603]  f'=[8521.8 8394.1 8273.  8048.5 7994.1 7627.6] nm/V
+  A=1.0000  phi=-0.3597 rad
+  6 quadrature points at V=[0.366 0.412 0.458 0.506 0.554 0.603]
+
+Consistency check — f'(V_q) vs (λ/4π)|dNDI/dV| at quadrature points:
+  Up  : f'=[7600.59 7927.7  7949.84 8243.96 8237.94 8350.  ]  expected=[7600.44 7927.32 7949.35 8243.35 8237.51 8349.68]
+  Down: f'=[8521.89 8394.25 8273.4  8048.91 7994.48 7627.88]  expected=[8521.83 8394.11 8273.04 8048.48 7994.05 7627.59]
+
+Half-wavelength sanity check  (ground truth: λ/2 = 776.75 nm):
+  Up:  V1=0.4666 V   V2=0.5608 V   ΔV=0.0942 V
+         model displacement = 771.31 nm   (expected 776.75 nm)   error = -5.44 nm  (-0.70%)
+  Up recommended QP (closest positive-slope to V_CENTER=0.5): V=0.4666 V   slope=64.303   f'(V)=7949.8 nm/V
+  Down:  V1=0.4585 V   V2=0.5539 V   ΔV=0.0954 V
+         model displacement = 774.78 nm   (expected 776.75 nm)   error = -1.97 nm  (-0.25%)
+  Down recommended QP (closest positive-slope to V_CENTER=0.5): V=0.4585 V   slope=66.921   f'(V)=8273.4 nm/V
+Saved data.csv
+Saved quadrature_points.csv
+Saved plot_raw.png
+Saved plot_phase.png
+Saved plot_ndi_nti.png
+Saved plot_model_fit.png
+Saved plot_hysteresis.png
+
+All output logged to: calibrations\2026-06-29_23-46-49\calibration_output.txt

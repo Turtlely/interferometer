@@ -1,0 +1,10 @@
+Output directory: photodiode_linearity_runs\2026-07-07_18-14-34
+Logging all output to: photodiode_linearity_runs\2026-07-07_18-14-34\photodiode_linearity_output.txt
+Loading calibration: calibrations\2026-07-07_18-13-40\calibration.json
+Using 'up' spline, quadrature point V_qp = 0.4874 V (dNDI/dV = 62.809)
+f(V_qp) = 3344.841 nm   f'(V_qp) = 7875.29 nm/V
+Parked at quadrature point V = 0.4874 V
+
+======================================================================
+TEST 1: triangle-wave linearity test, amplitude = 10.0 nm
+======================================================================

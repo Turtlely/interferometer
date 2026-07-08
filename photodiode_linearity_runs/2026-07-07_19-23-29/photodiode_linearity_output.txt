@@ -1,0 +1,10 @@
+Output directory: photodiode_linearity_runs\2026-07-07_19-23-29
+Logging all output to: photodiode_linearity_runs\2026-07-07_19-23-29\photodiode_linearity_output.txt
+Loading calibration: calibrations\2026-07-07_18-21-14\calibration.json
+Using 'up' spline. Calibration's recommended quadrature point: V = 0.5327 V (dNDI/dV = 66.278). This is only a starting guess for the PID lock below -- the actual working quadrature point is wherever the lock settles.
+
+Starting PID lock  (target NDI=0, threshold=0.05, hold=30.0s, timeout=30.0s)
+Starting near V=0.5327 V
+  Lock timed out after 30.0s
+WARNING: PID did not lock within timeout. Proceeding with best estimate voltage -- results below should be treated cautiously.
+  Saved photodiode_linearity_runs\2026-07-07_19-23-29\pid_lock_trace.png

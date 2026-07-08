@@ -1,0 +1,17 @@
+{
+    "amplitude_nm": 10.0,
+    "n_cycles": 10,
+    "hysteresis_overshoot_fraction": 1.0,
+    "top_corner_gap_V": -2.6170044493567524e-05,
+    "bottom_corner_gap_V": -2.4913395695880247e-05,
+    "target_ndi_plus": 0.1147447919100631,
+    "target_ndi_minus": -0.04832709222682541,
+    "ndi_offset_at_qp": 0.07293697378927756,
+    "fit": {
+        "slope_per_nm": 0.001264033503622059,
+        "intercept": 0.06759646938231496,
+        "r_squared": 0.17523260703243881,
+        "cubic_coeff_per_nm3": 9.882978048041693e-07,
+        "linear_coeff_per_nm": -0.0021783094584698413
+    }
+}

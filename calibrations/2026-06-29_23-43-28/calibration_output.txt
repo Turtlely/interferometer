@@ -1,0 +1,23 @@
+Output directory: calibrations\2026-06-29_23-43-28
+Logging all output to: calibrations\2026-06-29_23-43-28\calibration_output.txt
+Requested freq : 0.500000 Hz
+Actual freq    : 0.465661 Hz
+Samples        : 16384
+Duration       : 2.147 s
+Phase alignment:
+  [up] shift=-15 samples  NTI var=0.000711
+  [down] shift=15 samples  NTI var=0.000822
+
+Trimmed to region of interest [0.350, 0.650] V (centered on V_CENTER=0.5):
+  Up:   2458 / 8193 samples kept
+  Down: 2458 / 8191 samples kept
+
+Fitting piezo model (up stroke)...
+    Measured 6 QP slopes: V=[0.368 0.418 0.467 0.514 0.561 0.607]  f'=[7674.6 7897.4 7836.2 8101.7 8201.  8359.4] nm/V
+  A=1.0000  phi=1.4103 rad
+  6 quadrature points at V=[0.368 0.418 0.467 0.514 0.561 0.607]
+
+Fitting piezo model (down stroke)...
+    Measured 6 QP slopes: V=[0.366 0.412 0.458 0.505 0.553 0.603]  f'=[8535.1 8425.6 8149.5 8121.4 7875.6 7549.8] nm/V
+  A=1.0000  phi=0.3658 rad
+  6 quadrature points at V=[0.366 0.412 0.458 0.505 0.553 0.603]

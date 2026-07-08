@@ -1,0 +1,32 @@
+Output directory: photodiode_linearity_runs\2026-07-07_18-31-40
+Logging all output to: photodiode_linearity_runs\2026-07-07_18-31-40\photodiode_linearity_output.txt
+Loading calibration: calibrations\2026-07-07_18-21-14\calibration.json
+Using 'up' spline. Calibration's recommended quadrature point: V = 0.5327 V (dNDI/dV = 66.278). This is only a starting guess for the PID lock below -- the actual working quadrature point is wherever the lock settles.
+
+Starting PID lock  (target NDI=0, threshold=0.05, hold=5.0s, timeout=30.0s)
+Starting near V=0.5327 V
+  Locked!  V_qp_actual=0.5196 V  NDI=-0.0014  (after 7.5s)
+  Saved photodiode_linearity_runs\2026-07-07_18-31-40\pid_lock_trace.png
+
+Working quadrature point: V_qp = 0.5196 V   (calibration predicted 0.5327 V, delta = -13.09 mV)
+f(V_qp) = 3731.874 nm   f'(V_qp) = 8337.42 nm/V
+
+======================================================================
+TEST 1: triangle-wave linearity test, amplitude = 10.0 nm
+======================================================================
+  NDI immediately before Test 1 (triangle drive): 0.0216
+Target amplitude = +/-10.0 nm -> drive offset=0.51962 V, amplitude=0.00120 V
+  [triangle] shift=0 samples  NTI var=0.000573
+
+Linear fit: NDI = 0.002932 * disp_nm + -0.011145   R^2=0.008261
+Odd-polynomial fit NDI = a*x + b*x^3:
+  a=0.002739 /nm   b=3.228e-06 /nm^3   (cubic term / linear term at x=10 nm: 1.179e-01)
+
+Saved photodiode_linearity_runs\2026-07-07_18-31-40\test1_linearity_data.csv
+Saved photodiode_linearity_runs\2026-07-07_18-31-40\test1_summary.json
+Saved photodiode_linearity_runs\2026-07-07_18-31-40\test1_linearity.png
+
+======================================================================
+TEST 2: single-tone spectral test
+======================================================================
+  NDI immediately before Test 2 (sinusoid drive): 0.1065

@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "64d47b309c759a8a",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d92e5044da85246",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5102397ca313c5e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mechanical Design.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mechanical Design"
+            }
+          },
+          {
+            "id": "d3f28f39e483d3f6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Calibrations, Testing, and Validation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Calibrations, Testing, and Validation"
+            }
+          },
+          {
+            "id": "8b7aff01181d0615",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Calibrations, Testing, and Validation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Calibrations, Testing, and Validation"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "858a575b65c4d306",
+    "type": "split",
+    "children": [
+      {
+        "id": "a5757cf09cf0a090",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0a0af37c2c9bda9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7a83a7ffde80706f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f1f75bac6eef9eed",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "7c3aa3582fed1bfe",
+    "type": "split",
+    "children": [
+      {
+        "id": "ddc234ad9af86416",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b29f1e6ffc260a77",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Calibrations, Testing, and Validation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Calibrations, Testing, and Validation"
+            }
+          },
+          {
+            "id": "f4cda86e6a6c66fb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Calibrations, Testing, and Validation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Calibrations, Testing, and Validation"
+            }
+          },
+          {
+            "id": "2d4b8504a7dd5bf3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e451ce18ff00c520",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "795e16169cc7985d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Calibrations, Testing, and Validation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Calibrations, Testing, and Validation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d3f28f39e483d3f6",
+  "lastOpenFiles": [
+    "Mechanical Design.md",
+    "Calibrations, Testing, and Validation.md",
+    "FPGA digital design.md",
+    "Next Steps.md",
+    "Untitled",
+    "Pasted image 20260703211648.png",
+    "Pasted image 20260703211155.png",
+    "Pasted image 20260703211056.png",
+    "Pasted image 20260703211014.png",
+    "Pasted image 20260703210858.png",
+    "Pasted image 20260703205522.png",
+    "Pasted image 20260703203331.png",
+    "Pasted image 20260703202756.png",
+    "Pasted image 20260703201940.png",
+    "Pasted image 20260703201618.png",
+    "Welcome.md"
+  ]
+}

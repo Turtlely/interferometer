@@ -1,0 +1,54 @@
+Output directory: calibrations\2026-06-30_00-08-48
+Logging all output to: calibrations\2026-06-30_00-08-48\calibration_output.txt
+Requested freq : 0.500000 Hz
+Actual freq    : 0.465661 Hz
+Samples        : 16384
+Duration       : 2.147 s
+Phase alignment:
+  [up] shift=-15 samples  NTI var=0.000428
+  [down] shift=14 samples  NTI var=0.000566
+
+Fitting piezo model (up stroke)...
+    Measured 20 QP slopes: V=[0.044 0.103 0.161 0.215 0.268 0.32  0.371 0.421 0.47  0.517 0.564 0.61
+ 0.655 0.7   0.744 0.788 0.831 0.875 0.917 0.96 ]  f'=[6297.3 6489.4 6938.  7078.8 7374.7 7606.3 7768.8 7855.5 7967.1 8165.9
+ 8196.2 8424.9 8558.1 8598.6 8628.3 8901.4 9103.2 9178.6 8883.8 8819. ] nm/V
+  A=1.0000  phi=-2.0060 rad
+  20 quadrature points at V=[0.044 0.103 0.161 0.215 0.268 0.32  0.371 0.421 0.47  0.517 0.564 0.61
+ 0.655 0.7   0.744 0.788 0.831 0.875 0.917 0.96 ]
+
+Fitting piezo model (down stroke)...
+    Measured 20 QP slopes: V=[0.027 0.069 0.11  0.152 0.194 0.237 0.281 0.325 0.369 0.415 0.462 0.509
+ 0.557 0.606 0.657 0.709 0.763 0.818 0.875 0.936]  f'=[9340.7 9251.8 9380.5 9154.9 9203.8 8958.5 8858.1 8728.1 8524.8 8311.8
+ 8171.2 8033.5 7880.  7630.6 7624.5 7218.4 7027.2 6879.1 6917.  6206.4] nm/V
+  A=1.0000  phi=-1.8995 rad
+  20 quadrature points at V=[0.027 0.069 0.11  0.152 0.194 0.237 0.281 0.325 0.369 0.415 0.462 0.509
+ 0.557 0.606 0.657 0.709 0.763 0.818 0.875 0.936]
+
+Consistency check — f'(V_q) vs (λ/4π)|dNDI/dV| at quadrature points:
+  Up  : f'=[6299.04 6510.17 6882.81 7156.77 7373.15 7582.98 7770.41 7895.41 7977.08
+ 8106.81 8294.98 8444.24 8508.95 8549.32 8697.98 8950.13 9109.5  9091.45
+ 8945.22 8811.21]  expected=[6297.29 6489.45 6937.98 7078.79 7374.69 7606.31 7768.81 7855.52 7967.11
+ 8165.92 8196.24 8424.88 8558.08 8598.64 8628.34 8901.37 9103.24 9178.59
+ 8883.77 8819.01]
+  Down: f'=[9325.92 9314.55 9289.   9237.81 9146.88 9016.43 8865.15 8701.12 8527.11
+ 8352.78 8179.95 8022.35 7883.91 7727.99 7518.42 7273.67 7044.73 6878.7
+ 6915.01 6213.83]  expected=[9340.74 9251.84 9380.51 9154.86 9203.77 8958.51 8858.08 8728.14 8524.77
+ 8311.79 8171.16 8033.51 7880.   7630.6  7624.52 7218.44 7027.22 6879.08
+ 6916.97 6206.43]
+
+Half-wavelength sanity check  (ground truth: λ/2 = 776.75 nm):
+  Up:  V1=0.4696 V   V2=0.5640 V   ΔV=0.0944 V
+         model displacement = 766.15 nm   (expected 776.75 nm)   error = -10.60 nm  (-1.36%)
+  Up recommended QP (closest positive-slope to V_CENTER=0.5): V=0.4696 V   slope=64.447   f'(V)=7977.1 nm/V
+  Down:  V1=0.4615 V   V2=0.5571 V   ΔV=0.0956 V
+         model displacement = 766.76 nm   (expected 776.75 nm)   error = -9.99 nm  (-1.29%)
+  Down recommended QP (closest positive-slope to V_CENTER=0.5): V=0.4615 V   slope=66.097   f'(V)=8179.9 nm/V
+Saved data.csv
+Saved quadrature_points.csv
+Saved plot_raw.png
+Saved plot_phase.png
+Saved plot_ndi_nti.png
+Saved plot_model_fit.png
+Saved plot_hysteresis.png
+
+All output logged to: calibrations\2026-06-30_00-08-48\calibration_output.txt

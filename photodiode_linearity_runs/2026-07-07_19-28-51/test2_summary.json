@@ -1,0 +1,53 @@
+{
+    "drive": {
+        "amplitude_nm": 10.0,
+        "F0_requested_hz": 25.0,
+        "F0_actual_hz": 25.029294192790985,
+        "offset_V": 0.5213799220098017,
+        "amplitude_V": 0.0012080066698575975
+    },
+    "acquisition": {
+        "sample_rate_hz": 1907.3486328124998,
+        "n_samples": 16384,
+        "duration_s": 8.589410304000001,
+        "freq_resolution_hz": 0.1164153218269348
+    },
+    "fundamental_power": 0.007491794854487413,
+    "total_power": 0.010765457437049727,
+    "noise_and_harmonics_power": 0.0032736625825623145,
+    "snr_linear": 2.2885055089042017,
+    "snr_db": 3.5955196220086103,
+    "thd": 0.01357742962573762,
+    "harmonics": [
+        {
+            "n": 1,
+            "frequency_hz": 25.029294192790985,
+            "power": 0.007491794854487413,
+            "power_ratio_to_fundamental": 1.0
+        },
+        {
+            "n": 2,
+            "frequency_hz": 50.05858838558197,
+            "power": 6.053477575056665e-07,
+            "power_ratio_to_fundamental": 8.080143266911228e-05
+        },
+        {
+            "n": 3,
+            "frequency_hz": 75.08788257837296,
+            "power": 4.599648212558872e-07,
+            "power_ratio_to_fundamental": 6.139581104258065e-05
+        },
+        {
+            "n": 4,
+            "frequency_hz": 100.11717677116394,
+            "power": 2.470797669174454e-07,
+            "power_ratio_to_fundamental": 3.298004973660621e-05
+        },
+        {
+            "n": 5,
+            "frequency_hz": 125.14647096395493,
+            "power": 6.869452799622333e-08,
+            "power_ratio_to_fundamental": 9.169301793558441e-06
+        }
+    ]
+}

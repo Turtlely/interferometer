@@ -1,0 +1,16 @@
+{
+    "timestamp": "2026-07-02_14-57-10",
+    "calibration": "calibrations\\2026-07-02_14-37-21\\calibration.json",
+    "wavelength_nm": 1550.0,
+    "V_qp_estimate": 0.524658,
+    "V_qp_actual": 0.50411,
+    "V_target": 0.690889,
+    "delta_V": 0.186778,
+    "f_at_qp_nm": 3659.723,
+    "f_at_target_nm": 5209.723,
+    "delta_f_nm": 1550.0,
+    "locked": true,
+    "rms_residual": 0.518811,
+    "r2": 0.445557,
+    "fringe_count": 2.0
+}

@@ -1,0 +1,12 @@
+{
+    "amplitude_nm": 10.0,
+    "drive_offset_V": 0.5196210712520688,
+    "drive_amplitude_V": 0.0011994129104851425,
+    "fit": {
+        "slope_per_nm": 0.0029317745989402024,
+        "intercept": -0.011145082633320895,
+        "r_squared": 0.008260731042108227,
+        "cubic_coeff_per_nm3": 3.2281842506434538e-06,
+        "linear_coeff_per_nm": 0.002738588645278833
+    }
+}

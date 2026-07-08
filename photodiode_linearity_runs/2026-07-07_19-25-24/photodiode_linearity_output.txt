@@ -1,0 +1,90 @@
+Output directory: photodiode_linearity_runs\2026-07-07_19-25-24
+Logging all output to: photodiode_linearity_runs\2026-07-07_19-25-24\photodiode_linearity_output.txt
+Loading calibration: calibrations\2026-07-07_18-21-14\calibration.json
+Using 'up' spline. Calibration's recommended quadrature point: V = 0.5327 V (dNDI/dV = 66.278). This is only a starting guess for the PID lock below -- the actual working quadrature point is wherever the lock settles.
+
+Starting PID lock  (target NDI=0, threshold=0.05, hold=10.0s, timeout=30.0s)
+Starting near V=0.5327 V
+  Locked!  V_qp_actual=0.5252 V  NDI=-0.0007  (after 14.7s)
+  Saved photodiode_linearity_runs\2026-07-07_19-25-24\pid_lock_trace.png
+
+Working quadrature point: V_qp = 0.5252 V   (calibration predicted 0.5327 V, delta = -7.52 mV)
+  via spline_up: f(V_qp) = 3778.389 nm   f'(V_qp) = 8354.50 nm/V
+  via spline_dn: f(V_qp) = 4703.109 nm   f'(V_qp) = 8185.97 nm/V
+
+======================================================================
+TEST 1: triangle-wave linearity test, amplitude = 10.0 nm
+======================================================================
+  NDI immediately before Test 1 (triangle drive): 0.0016
+Reference sweep (cycle 0) targets: +/-10.0 nm
+  top corner:    nominal V=0.52639 V, measured hysteresis gap=-0.03 mV, driving to V=0.52637 V
+  bottom corner: nominal V=0.52397 V, measured hysteresis gap=-0.02 mV, driving to V=0.52395 V
+
+Reference sweep measured: target_ndi_plus=0.0739   target_ndi_minus=-0.0290
+Repeating cycles 1..9 by matching these NDI values (not fixed voltages)...
+  cycle 1: up OK (42 steps, ended V=0.5260), down OK (34 steps, ended V=0.5243)
+  cycle 2: up OK (34 steps, ended V=0.5260), down OK (29 steps, ended V=0.5244)
+  cycle 3: up OK (32 steps, ended V=0.5260), down OK (34 steps, ended V=0.5243)
+  cycle 4: up OK (29 steps, ended V=0.5257), down OK (34 steps, ended V=0.5239)
+  cycle 5: up OK (32 steps, ended V=0.5255), down OK (39 steps, ended V=0.5236)
+  cycle 6: up OK (39 steps, ended V=0.5255), down OK (31 steps, ended V=0.5238)
+  cycle 7: up OK (34 steps, ended V=0.5255), down OK (27 steps, ended V=0.5240)
+  cycle 8: up OK (34 steps, ended V=0.5256), down OK (32 steps, ended V=0.5239)
+  cycle 9: up OK (34 steps, ended V=0.5255), down OK (32 steps, ended V=0.5238)
+
+Total samples: 701   analysis samples (cycles 1..9): 602
+NDI offset check: mean ndi_1 near disp=0 is 0.0369 (lock and analysis now use the same NDI formula, so this should be close to 0)
+
+Linear fit (cycles 1..9 only, cycle 0 excluded): NDI = 0.004954 * disp_nm + 0.033966   R^2=0.641572
+Odd-polynomial fit NDI = a*x + b*x^3:
+  a=0.001769 /nm   b=-3.756e-06 /nm^3   (cubic term / linear term at x=10 nm: 2.123e-01)
+
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test1_linearity_data.csv
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test1_summary.json
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test1_time_domain.png
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test1_linearity.png
+
+======================================================================
+TEST 2: single-tone spectral test
+======================================================================
+
+Starting PID lock  (target NDI=0, threshold=0.05, hold=10.0s, timeout=30.0s)
+Starting near V=0.5252 V
+  Locked!  V_qp_actual=0.5238 V  NDI=-0.0025  (after 10.0s)
+  Saved photodiode_linearity_runs\2026-07-07_19-25-24\pid_lock_trace.png
+Re-locked at V_qp = 0.5238 V before Test 2
+Driving sinusoid: amplitude=10.0 nm (hysteresis voltage overshoot: top -0.02 mV, bottom -0.02 mV) -> offset=0.52381 V, amp=0.00121 V, F0=25.0 Hz
+Requested F0=25.0 Hz, actual F0=25.029294 Hz
+Sample rate: 1907.35 Hz   N samples: 16384   duration: 8.589 s   freq resolution: 0.1164 Hz
+  [sine] shift=0 samples  NTI var=0.000529
+
+Fundamental (F0=25.029 Hz) power: 7.371895e-03
+Total power (all bins):                    1.742587e-02
+Power outside F0 peak (noise + harmonics):  1.005398e-02
+SNR (fundamental / everything else): 7.332e-01  (-1.35 dB)
+
+Harmonic breakdown (relative to fundamental power):
+  n=1: f=  25.029 Hz   power=7.371895e-03   power/fundamental=1.000e+00  (fundamental)
+  n=2: f=  50.059 Hz   power=1.115938e-06   power/fundamental=1.514e-04
+  n=3: f=  75.088 Hz   power=9.389161e-07   power/fundamental=1.274e-04
+  n=4: f= 100.117 Hz   power=1.739531e-07   power/fundamental=2.360e-05
+  n=5: f= 125.146 Hz   power=6.918291e-07   power/fundamental=9.385e-05
+
+Total Harmonic Distortion (sqrt(sum P_2..N / P_1)): 1.990e-02  (1.9904 %)
+
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test2_spectrum.csv
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test2_summary.json
+Saved photodiode_linearity_runs\2026-07-07_19-25-24\test2_spectrum.png
+
+Re-locking after Test 2 (for drift logging / consistency)...
+
+Starting PID lock  (target NDI=0, threshold=0.05, hold=10.0s, timeout=30.0s)
+Starting near V=0.5238 V
+  Locked!  V_qp_actual=0.5225 V  NDI=0.0018  (after 10.0s)
+  Saved photodiode_linearity_runs\2026-07-07_19-25-24\pid_lock_trace.png
+Final lock check: V_qp = 0.5225 V (drifted -1.38 mV since pre-Test-2 lock)
+
+Ramping down to 0 V...
+Done.
+
+All output logged to: photodiode_linearity_runs\2026-07-07_19-25-24\photodiode_linearity_output.txt

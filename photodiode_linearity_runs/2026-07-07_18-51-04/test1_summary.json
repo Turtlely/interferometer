@@ -1,0 +1,15 @@
+{
+    "amplitude_nm": 2.0,
+    "turnaround_margin_nm": 3.0,
+    "drive_offset_V": 0.5299050100355304,
+    "drive_amplitude_V": 0.0006048022517277651,
+    "n_core_samples": 6560,
+    "n_total_samples": 16384,
+    "fit": {
+        "slope_per_nm": 0.008929572771274716,
+        "intercept": 0.039014735202360686,
+        "r_squared": 0.004840182194944087,
+        "cubic_coeff_per_nm3": -0.001060520949297922,
+        "linear_coeff_per_nm": 0.01148377590263807
+    }
+}

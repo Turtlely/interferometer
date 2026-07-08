@@ -1,0 +1,2 @@
+Output directory: calibrations\2026-07-02_15-49-12
+Logging all output to: calibrations\2026-07-02_15-49-12\calibration_output.txt
