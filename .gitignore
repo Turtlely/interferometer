@@ -181,13 +181,13 @@ cython_debug/
 .cursorindexingignore
 
 #custom
-.linearitytests
-.noisefloor
-.nosetests
-.old
-.old2
-.photodiode_linearity_runs
-.pidtuner
-.piezotests
-.positioningtests
-.snrtests
+.linearitytests/
+.noisefloor/
+.nosetests/
+.old/
+.old2/
+.photodiode_linearity_runs/
+.pidtuner/
+.piezotests/
+.positioningtests/
+.snrtests/
